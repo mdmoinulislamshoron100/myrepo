@@ -1,4 +1,4 @@
-Here I will keep my biodata
+Here I will keep my biodata (Md. Moinul Islam)
 
 About Me
 I am a Computer Science graduate with a BSc degree, completed in January 2025. I am passionate about technology, software engineering, and continuous learning.
@@ -14,3 +14,20 @@ Currently, I am focusing on DevOps and Cloud Engineering, developing practical s
 I am also interested in open-source contributions, collaborative software development, and learning professional industry workflows.
 
 My goal is to become a skilled DevOps and Cloud Engineer and build a successful international career in the technology industry.
+
+My Goals
+1. Become a professional DevOps and Cloud Engineer.
+2. Master Linux, Bash, Python, Git, and GitHub.
+3. Gain expertise in Docker, Kubernetes, and CI/CD.
+4. Become proficient in AWS and Cloud Infrastructure.
+5. Build real-world projects and a strong technical portfolio.
+6. Contribute to international open-source projects.
+7. Secure a job at a reputable international technology company.
+8. Pursue a Master's degree in Europe by 2028.
+9. Achieve a good IELTS score (7.0+).
+10. Gain international work experience.
+11. Improve problem-solving and system design skills.
+12. Develop strong communication and professional English skills.
+13. Become financially independent.
+14. Build a successful long-term career in technology.
+15. Continuously learn and adapt to emerging technologies, including AI and automation.
