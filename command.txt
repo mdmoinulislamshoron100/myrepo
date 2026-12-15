@@ -2,3 +2,5 @@ git clone url
 git clone url .
 git remote rename origin moinul
 git remote add shoron url
+git branch -D feature/workname
+git push remote_name --delete feature/workname
