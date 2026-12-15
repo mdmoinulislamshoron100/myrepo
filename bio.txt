@@ -1,1 +1,16 @@
 Here I will keep my biodata
+
+About Me
+I am a Computer Science graduate with a BSc degree, completed in January 2025. I am passionate about technology, software engineering, and continuous learning.
+
+Currently, I am focusing on DevOps and Cloud Engineering, developing practical skills in:
+- Linux and Bash Scripting
+- Python for DevOps Automation
+- Git and GitHub
+- Docker and Containerization
+- Networking Fundamentals
+- Cloud Computing (AWS)
+- CI/CD and Infrastructure Automation
+I am also interested in open-source contributions, collaborative software development, and learning professional industry workflows.
+
+My goal is to become a skilled DevOps and Cloud Engineer and build a successful international career in the technology industry.
